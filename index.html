@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Astrofab">
+  <meta name="theme-color" content="#0b0c12">
+  <title>Astrofab – Usine spatiale</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="cv"></canvas>
+
+  <div id="top">
+    <div id="res" class="chips"></div>
+    <div id="power">
+      <div id="pIcon">☀️</div>
+      <div class="pmain">
+        <div id="pText"></div>
+        <div class="pbars"><div class="ptrack"><div id="pBar"></div></div><div class="ptrack small"><div id="pCharge"></div></div></div>
+        <div id="pDay"></div>
+      </div>
+    </div>
+    <div id="speed">
+      <button data-s="0" title="Pause">❚❚</button>
+      <button data-s="1" title="Vitesse normale">1×</button>
+      <button data-s="2" title="Vitesse ×2">2×</button>
+      <button data-s="4" title="Vitesse ×4">4×</button>
+    </div>
+    <button id="menuBtn" title="Menu">☰</button>
+  </div>
+
+  <div id="obj"><button id="objToggle" title="Réduire">▾</button><div id="objInner"></div></div>
+
+  <div id="side">
+    <button id="bResearch"><span>🔬</span>Recherche</button>
+    <button id="bStock"><span>📦</span>Stock</button>
+    <button id="bHome"><span>🏠</span>Base</button>
+    <button id="bHelp"><span>❔</span>Aide</button>
+  </div>
+
+  <div id="tuto"></div>
+  <div id="info"></div>
+  <div id="action"></div>
+  <div id="toolbar"></div>
+  <div id="toasts"></div>
+  <div id="pauseBanner">⏸ PAUSE</div>
+  <div id="modal"></div>
+  <div id="loading">Atterrissage…</div>
+
+  <script src="js/data.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/sim.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
